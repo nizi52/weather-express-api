@@ -1,0 +1,15 @@
+{
+  "name": "weather-widget",
+  "version": "1.0.0",
+  "description": "Погодный виджет с фиктивными данными на Express.js",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "author": "Student",
+  "license": "MIT"
+}
